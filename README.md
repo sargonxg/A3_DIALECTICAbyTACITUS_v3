@@ -102,7 +102,7 @@ The workspace separates capsule contracts, building, extraction, compilation, gr
 
 ## Local inspection
 
-Requirements: Rust 1.81 or later.
+Requirements: Rust 1.95.0 or later (matching `rust-toolchain.toml`).
 
 ```bash
 git clone https://github.com/sargonxg/A3_DIALECTICAbyTACITUS_v3.git
