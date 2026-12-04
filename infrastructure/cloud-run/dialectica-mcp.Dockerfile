@@ -1,4 +1,4 @@
-FROM rust:1.81-slim-bookworm AS build
+FROM rust:1.95.0-slim-bookworm AS build
 
 WORKDIR /app
 COPY . .
