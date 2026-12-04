@@ -2,6 +2,8 @@
   <img src="assets/dialectica-mark.svg" alt="DIALECTICA by TACITUS" width="820">
 </p>
 
+[Engineer tour](docs/TOUR.md)
+
 <p align="center">
   <img src="https://img.shields.io/badge/status-active%20experimental-blue" alt="Active experimental project">
   <img src="https://img.shields.io/badge/Rust-2021-orange?logo=rust" alt="Rust 2021">
