@@ -17,6 +17,8 @@ jobs:
           test -f README.md
           test -f Cargo.toml
           test -f rust-toolchain.toml
+          test -f scripts/doctor.sh
+          test -f docs/TOUR.md
           test -f LICENSE
           test -f NOTICE
           test -f CITATION.cff
@@ -141,6 +143,12 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+      - uses: dtolnay/rust-toolchain@stable
+        with:
+          toolchain: '1.95.0'
+          components: rustfmt, clippy
+      - name: Toolchain doctor
+        run: bash scripts/doctor.sh
       - name: Check formatting
         run: cargo fmt --all -- --check
       - name: Check workspace
