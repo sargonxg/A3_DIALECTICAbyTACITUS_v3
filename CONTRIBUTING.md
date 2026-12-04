@@ -19,6 +19,12 @@ Read:
 - `docs/CAPSULE_SPEC.md`
 - `docs/BUILD_LEDGER.md`
 
+Then confirm the pinned toolchain:
+
+```bash
+bash scripts/doctor.sh
+```
+
 ## Pull Requests
 
 Every pull request should include:
