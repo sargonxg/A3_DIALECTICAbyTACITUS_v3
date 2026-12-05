@@ -2,7 +2,7 @@
   <img src="assets/dialectica-mark.svg" alt="DIALECTICA by TACITUS" width="820">
 </p>
 
-[Engineer tour](docs/TOUR.md)
+[Engineer tour](docs/TOUR.md) · [Advantage (<10 min)](docs/ADVANTAGE.md)
 
 <p align="center">
   <img src="https://img.shields.io/badge/status-active%20experimental-blue" alt="Active experimental project">
