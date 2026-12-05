@@ -19,6 +19,9 @@ jobs:
           test -f rust-toolchain.toml
           test -f scripts/doctor.sh
           test -f docs/TOUR.md
+          test -f docs/GOLDEN_PATH.md
+          test -f docs/ADVANTAGE.md
+          test -f docs/SECURITY_ADVISORIES.md
           test -f LICENSE
           test -f NOTICE
           test -f CITATION.cff

@@ -26,3 +26,7 @@ Most concrete fixture path:
 - Start at `fixtures/README.md` and `fixtures/golden-policy-capsule/expected-bundle/`
 
 See also: [TOUR.md](TOUR.md), [ABOUT_DIALECTICA.md](ABOUT_DIALECTICA.md), [LOCAL_DEVELOPMENT.md](LOCAL_DEVELOPMENT.md).
+
+## Toolchain (MSRV vs supported pin)
+
+Day-to-day engineering uses **Rust 1.95.0** from `rust-toolchain.toml` (doctor installs/checks this). `Cargo.toml` `rust-version = "1.81"` is a **compatibility floor only** — not the supported engineer path for demos/CI.

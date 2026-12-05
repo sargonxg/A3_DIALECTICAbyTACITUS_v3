@@ -1765,7 +1765,14 @@ mod tests {
         assert_eq!(receipt.entry_count, receipt.entries.len());
         let file = File::open(&archive_path).expect("archive should open");
         let mut archive = zip::ZipArchive::new(file).expect("zip should parse");
-        assert_eq!(archive.by_index(0).expect("first entry").name(), "mimetype");
+        assert_eq!(
+            archive
+                .by_index(0)
+                .expect("first entry")
+                .name()
+                .expect("entry name"),
+            "mimetype"
+        );
 
         let _ = fs::remove_dir_all(out);
         let _ = fs::remove_file(archive_path);

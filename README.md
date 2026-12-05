@@ -109,7 +109,7 @@ The workspace separates capsule contracts, building, extraction, compilation, gr
 
 ## Local inspection
 
-Requirements: Rust **1.95.0** matching `rust-toolchain.toml` (with `rustfmt` and `clippy`). Run the bootstrap check first:
+Requirements: Rust **1.95.0** matching `rust-toolchain.toml` (with `rustfmt` and `clippy`). Cargo.toml `rust-version = "1.81"` is a compatibility floor only — not the day-to-day pin. Run the bootstrap check first:
 
 ```bash
 git clone https://github.com/sargonxg/A3_DIALECTICAbyTACITUS_v3.git
