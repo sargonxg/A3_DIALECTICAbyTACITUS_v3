@@ -20,7 +20,6 @@ jobs:
           cargo update -p serde_json --precise 1.0.157
           cargo update -p pin-project-lite
           cargo update -p tokio --precise 1.53.3
-          cargo update -p cxx --precise 1.0.195
           echo LOCK_PATCH_BEGIN
           git diff --no-color -- Cargo.lock
           echo LOCK_PATCH_END
