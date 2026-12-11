@@ -221,7 +221,8 @@ pub fn query_ladybug_projection(
     // Newer Ladybug returns a fallible row. Propagate retrieval errors rather
     // than quietly dropping a row from the evidence projection.
     for row in result {
-        rows.push(row?.into_iter().map(|value| value.to_string()).collect());
+        let row = row.map_err(|_| GraphProjectionError::new("Ladybug query row conversion failed"))?;
+        rows.push(row.into_iter().map(|value| value.to_string()).collect());
     }
 
     Ok(LadybugQueryOutput { columns, rows })
