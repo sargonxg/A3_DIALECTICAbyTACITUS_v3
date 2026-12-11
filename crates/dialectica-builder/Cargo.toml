@@ -12,7 +12,7 @@ dialectica-compiler = { path = "../dialectica-compiler" }
 dialectica-extractor = { path = "../dialectica-extractor" }
 serde = { version = "1", features = ["derive"] }
 serde_json = "1"
-sha2 = "0.10"
+sha2 = "0.11"
 
 [lints]
 workspace = true
