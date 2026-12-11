@@ -215,12 +215,16 @@ pub fn query_ladybug_projection(
     let database_path = capsule_dir.join(dialectica_capsule::LADYBUG_DATABASE_PATH);
     let db = Database::new(database_path, SystemConfig::default().read_only(true))?;
     let conn = Connection::new(&db)?;
-    let mut result = conn.query(cypher)?;
+    let result = conn.query(cypher)?;
     let columns = result.get_column_names();
-    let rows = result
-        .by_ref()
-        .map(|row| row.into_iter().map(|value| value.to_string()).collect())
-        .collect();
+    let mut rows = Vec::new();
+    // Newer Ladybug returns a fallible row. Propagate retrieval errors rather
+    // than quietly dropping a row from the evidence projection.
+    for row in result {
+        let row =
+            row.map_err(|_| GraphProjectionError::new("Ladybug query row conversion failed"))?;
+        rows.push(row.into_iter().map(|value| value.to_string()).collect());
+    }
 
     Ok(LadybugQueryOutput { columns, rows })
 }
